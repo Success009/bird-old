@@ -1,4 +1,4 @@
-# old-bird
+# bird-old
 
 Old, unmaintained project. No longer developed.
 
